@@ -2,7 +2,7 @@
 
 <a href="https://github.com/IamAbhinav01/AeroMind-Distributed-Flight-Reservation-System"><img alt="AeroMind" src="./assets/project_0.svg" width="49%"></a> <a href="https://github.com/IamAbhinav01/coderX"><img alt="coderX" src="./assets/project_1.svg" width="49%"></a> <a href="https://github.com/IamAbhinav01/RateLimiter"><img alt="RateLimiter" src="./assets/project_2.svg" width="49%"></a> <a href="https://github.com/IamAbhinav01/NimbusCodex"><img alt="NimbusCodex" src="./assets/project_3.svg" width="49%"></a> <a href="https://github.com/IamAbhinav01/KITCHENELITEAI----cullinary-expertise"><img alt="KitchenELITE AI" src="./assets/project_4.svg" width="49%"></a> <a href="https://github.com/IamAbhinav01/Med_Vision"><img alt="MedVision AI" src="./assets/project_5.svg" width="49%"></a>
 
-<img alt="04 Neural Activity Metrics" src="./assets/header_04.svg" width="100%"> <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=IamAbhinav01&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_color=cdc7ad&bg_color=FBF8F1&title_color=D93A3A&icon_color=D93A3A&text_color=5E564C&ring_color=D93A3A" alt="GitHub stats"/> &nbsp;&nbsp; <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=IamAbhinav01&layout=compact&hide_border=false&border_color=cdc7ad&bg_color=FBF8F1&title_color=D93A3A&text_color=5E564C" alt="Top languages"/>
+<img alt="04 Neural Activity Metrics" src="./assets/header_04.svg" width="100%"> <img height="180em" src="./assets/top-langs.svg" alt="Top languages"/>
 
 <br/><br/>
 
